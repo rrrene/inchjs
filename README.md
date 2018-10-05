@@ -19,6 +19,7 @@ If there are no inline-docs yet, `inchjs` can tell you where to start.
 To install simply run:
 
     $ npm install inchjs
+    $ gem install inch
 
 
 
